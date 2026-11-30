@@ -73,7 +73,7 @@
             "settings": {
               "message": "<p><strong>The Holiday Sale: Extra 20% Off P24</strong></p>",
               "url": "/products/amplifye-p24",
-              "show_from": "2026-12-02 00:00",
+              "show_from": "2026-12-19 12:01",
               "show_until": "2026-12-31 23:59",
               "pages_mode": "exclude",
               "pages": "sachets\n/tools/recurring"
