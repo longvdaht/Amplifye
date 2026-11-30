@@ -62,6 +62,18 @@
               "message": "<p><strong>The Holiday Sale: Extra 20% Off P24</strong></p><p>Get it by Christmas: Order by 12pm PT on 12/15 for standard shipping | 12pm PT on 12/19 for express shipping</p>",
               "url": "/products/amplifye-p24",
               "show_from": "2026-12-02 00:00",
+              "show_until": "2026-12-19 12:00",
+              "pages_mode": "exclude",
+              "pages": "sachets\n/tools/recurring"
+            }
+          },
+          "block_fGqRQg": {
+            "type": "block",
+            "name": "Block - Holiday Sale",
+            "settings": {
+              "message": "<p><strong>The Holiday Sale: Extra 20% Off P24</strong></p>",
+              "url": "/products/amplifye-p24",
+              "show_from": "2026-12-02 00:00",
               "show_until": "2026-12-31 23:59",
               "pages_mode": "exclude",
               "pages": "sachets\n/tools/recurring"
@@ -96,6 +108,7 @@
           "block_i4a6cK",
           "block_7mfM7c",
           "block_BDF6Ty",
+          "block_fGqRQg",
           "block_VMphUk",
           "block_ybymP6"
         ],
