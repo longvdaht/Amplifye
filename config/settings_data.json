@@ -19,18 +19,6 @@
       "g-announcement": {
         "type": "g-announcement",
         "blocks": {
-          "block_7mfM7c": {
-            "type": "block",
-            "name": "Block - Cyber Monday last chance",
-            "settings": {
-              "message": "<p>Cyber Monday last chance: Extra 26% off P24 ends tonight</p>",
-              "url": "/products/amplifye-p24",
-              "show_from": "2026-12-01 00:00",
-              "show_until": "2026-12-01 23:59",
-              "pages_mode": "exclude",
-              "pages": "sachets\n/tools/recurring"
-            }
-          },
           "block_VMphUk": {
             "type": "block",
             "name": "Block - Free US shipping + 30-day promise",
@@ -56,7 +44,6 @@
           }
         },
         "block_order": [
-          "block_7mfM7c",
           "block_VMphUk",
           "block_ybymP6"
         ],
